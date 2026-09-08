@@ -272,27 +272,24 @@
   font-weight: 400;
 }
 /* Switch and toggle styling */
-.dark [data-state="unchecked"],
 .dark [role="switch"][data-state="unchecked"],
 .dark button[role="switch"][data-state="unchecked"] {
   background-color: #3d3533 !important;
   border: 1px solid #574c49 !important;
 }
 
-.dark [role="switch"] span,
-.dark [data-state="unchecked"] span,
-.dark button[role="switch"] span {
+.dark [role="switch"][data-state="unchecked"] span,
+.dark button[role="switch"][data-state="unchecked"] span {
   background-color: #ece9e7 !important;
 }
 
-.dark [data-state="checked"],
 .dark [role="switch"][data-state="checked"],
 .dark button[role="switch"][data-state="checked"] {
   background-color: #3eb15f !important;
   border: 1px solid #49db7e !important;
 }
 
-.dark [data-state="checked"] span,
+.dark [role="switch"][data-state="checked"] span,
 .dark button[role="switch"][data-state="checked"] span {
   background-color: #ffffff !important;
 }
