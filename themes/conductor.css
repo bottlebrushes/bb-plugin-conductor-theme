@@ -221,6 +221,56 @@
   --sidebar-foreground: #ece9e7;
   color: #ece9e7;
 }
+
+/* Sidebar section & project headers */
+.dark [data-sidebar="group-label"],
+.dark [data-sidebar-sticky-tier="label"],
+.dark [data-sidebar-sticky-tier="project"],
+.dark [data-sidebar-section-id] > [data-sidebar-sticky-tier="label"],
+.dark [data-sidebar-section-id] > [data-sidebar-sticky-tier] {
+  color: var(--subtle-foreground);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+
+.dark [data-sidebar="group-label"] span,
+.dark [data-sidebar-sticky-tier="label"] span {
+  font-weight: 600;
+}
+
+.dark .bb-sidebar-thread-title {
+  color: #ece9e7;
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+
+.dark .bb-sidebar-selected-row .bb-sidebar-thread-title {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* Light mode sidebar hierarchy */
+[data-sidebar="group-label"],
+[data-sidebar-sticky-tier="label"],
+[data-sidebar-sticky-tier="project"],
+[data-sidebar-section-id] > [data-sidebar-sticky-tier="label"],
+[data-sidebar-section-id] > [data-sidebar-sticky-tier] {
+  color: var(--subtle-foreground);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+
+[data-sidebar="group-label"] span,
+[data-sidebar-sticky-tier="label"] span {
+  font-weight: 600;
+}
+
+.bb-sidebar-thread-title {
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
 /* Switch and toggle styling */
 .dark [data-state="unchecked"],
 .dark [role="switch"][data-state="unchecked"],
